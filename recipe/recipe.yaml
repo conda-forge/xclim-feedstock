@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: xclim
-  version: "1.0.1"
+  version: "1.0.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: d20e19010b3b7f710328e1513071690754382c26d1fec450a1e77cc1bc799df9
+  sha256: 64b07d0cbf4478bf19206f4a64a62653735517defec23cc2edecf08929b814b9
 
 build:
   number: 0
